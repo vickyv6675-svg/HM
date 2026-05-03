@@ -17,7 +17,7 @@ task_queue = queue.Queue()
 
 # --- CONFIG ---
 BASE_URL = "https://retrostress.net"
-ACCESS_KEY = "46005d16f78b4a149163a654e0bfc4634b94c68940fb43cfb84730b7cab6c119"
+ACCESS_KEY = "dd50dfa7f91a4a7cba3f9c151ab0c640753d9e6c51124e8a9832e7394b09c90d"
 
 driver = None
 wait = None
